@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Airlines - Flight Status</title>
+    <link rel="stylesheet" href="flight.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="brand">
+            <img src="bmw logo.jpg" alt="BMW Logo" class="brand-logo">
+            <div>
+                <h1>BMW AIRLINES</h1>
+                <p>FLIGHT STATUS</p>
+            </div>
+        </div>
+
+      
+    </header>
+
+    <main class="page-content">
+
+        <section class="intro">
+            <h2>Check Your Flight Status</h2>
+            <p>Explore demo flight schedules and availability.</p>
+        </section>
+
+        <section class="search-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Search Flights</h2>
+                    <p>Choose your travel details and apply filters.</p>
+                </div>
+
+                <button type="button" id="refreshButton"
+                    class="secondary-button">
+                    ↻ Refresh Flights
+                </button>
+            </div>
+
+            <form id="flightSearchForm">
+
+                <div class="search-grid">
+
+                    <label>
+                        Departure City
+                        <select id="departureFilter">
+                            <option value="">All departure cities</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Arrival City
+                        <select id="arrivalFilter">
+                            <option value="">All arrival cities</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Date
+                        <input type="date" id="dateFilter">
+                    </label>
+
+                    <label>
+                        Maximum Price (USD)
+                        <input type="number" id="priceFilter"
+                            min="0" placeholder="Any price">
+                    </label>
+
+                    <label>
+                        Departure Time
+                        <select id="timeFilter">
+                            <option value="">Any time</option>
+                            <option value="morning">Morning</option>
+                            <option value="afternoon">Afternoon</option>
+                            <option value="evening">Evening</option>
+                            <option value="night">Night</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Travel Class
+                        <select id="classFilter">
+                            <option value="">All classes</option>
+                            <option value="Economy">Economy</option>
+                            <option value="Business">Business</option>
+                            <option value="First Class">First Class</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Maximum Duration
+                        <select id="durationFilter">
+                            <option value="">Any duration</option>
+                            <option value="5">Up to 5 hours</option>
+                            <option value="10">Up to 10 hours</option>
+                            <option value="15">Up to 15 hours</option>
+                            <option value="20">Up to 20 hours</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Availability
+                        <select id="availabilityFilter">
+                            <option value="">All availability</option>
+                            <option value="available">Available seats</option>
+                            <option value="limited">Limited seats</option>
+                            <option value="full">Fully booked</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="primary-button">
+                        Search Flights
+                    </button>
+
+                    <button type="button" id="resetButton"
+                        class="secondary-button">
+                        Reset Filters
+                    </button>
+                </div>
+
+            </form>
+
+            <p class="demo-note">
+                Demo only: flight times, prices, statuses and seats
+                are randomly generated. They are not real airline information.
+            </p>
+
+        </section>
+
+        <section class="results-section">
+
+            <div class="results-heading">
+                <div>
+                    <h2>Available Flights</h2>
+                    <p id="resultsCount">Loading flights...</p>
+                </div>
+
+                <span class="update-label">
+                    Demo schedules update every 3 hours
+                </span>
+            </div>
+
+            <div id="flightList" class="flight-grid"></div>
+
+            <p id="noResults" class="no-results" hidden>
+                No flights match your selected filters.
+                Try changing your search.
+            </p>
+
+        </section>
+
+        <section id="flightDetailsSection"
+            class="details-section" hidden>
+
+            <h2>Selected Flight Details</h2>
+            <div id="flightDetails"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>BMW AIRLINES</p>
+        <p>
+            © 2026 BMW Airlines. All rights reserved.
+            Student demonstration project.
+        </p>
+    </footer>
+
+   
+
+</body>
+</html>
