@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Airlines - Flight Reservation</title>
+    <link rel="stylesheet" href="booking.css">
+    
+   
+</head>
+<body>
+
+<header>
+    <div class="logo">
+    <img src="bmw logo.jpg" alt="BMW Airlines Logo">
+    <h2>BMW AIRLINES</h2>
+</div>
+ <a href="http://localhost/BMW_Airline/hamza.html" class="home-btn">
+    Home
+</a>
+</header>
+
+<div class="booking-container">
+
+    <h1>Flight Reservation</h1>
+    <p class="subtitle">Book your journey with BMW Airlines</p>
+
+    <form id="bookingForm">
+
+        <h3>Flight Details</h3>
+
+        <div class="form-grid">
+
+            <div class="field">
+                <label>Trip Type</label>
+                <select id="tripType" name="trip_type" required>
+                    <option value="One Way">One Way</option>
+                    <option value="Round Trip">Round Trip</option>
+                    <option value="Multi-City">Multi-City</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Travel Class</label>
+                <select id="travelClass" name="travel_class" required>
+                    <option value="Economy">Economy</option>
+                    <option value="Business">Business</option>
+                    <option value="First Class">First Class</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Departure City</label>
+                <select id="departure" name="departure_city" required>
+                    <option value="">Select Departure City</option>
+                    <option>Islamabad</option>
+                    <option>Karachi</option>
+                    <option>Lahore</option>
+                    <option>Multan</option>
+                    <option>Faisalabad</option>
+                    <option>Peshawar</option>
+                    <option>Quetta</option>
+                    <option>Dubai</option>
+                    <option>London</option>
+                    <option>Toronto</option>
+                    <option>New York</option>
+                    <option>Paris</option>
+                    <option>Istanbul</option>
+                    <option>Doha</option>
+                    <option>Riyadh</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Arrival City</label>
+                <select id="arrival" name="arrival_city" required>
+                    <option value="">Select Arrival City</option>
+                    <option>Islamabad</option>
+                    <option>Karachi</option>
+                    <option>Lahore</option>
+                    <option>Multan</option>
+                    <option>Faisalabad</option>
+                    <option>Peshawar</option>
+                    <option>Quetta</option>
+                    <option>Dubai</option>
+                    <option>London</option>
+                    <option>Toronto</option>
+                    <option>New York</option>
+                    <option>Paris</option>
+                    <option>Istanbul</option>
+                    <option>Doha</option>
+                    <option>Riyadh</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Departure Date</label>
+                <input type="date" id="departureDate"
+                       name="departure_date" required>
+            </div>
+
+            <div class="field" id="returnBox">
+                <label>Return Date</label>
+                <input type="date" id="returnDate" name="return_date">
+            </div>
+
+            <div class="field">
+                <label>Adults</label>
+                <input type="number" id="adults" name="adults"
+                       min="1" value="1" required>
+            </div>
+
+            <div class="field">
+                <label>Children</label>
+                <input type="number" id="children" name="children"
+                       min="0" value="0" required>
+            </div>
+
+            <div class="field">
+                <label>Seat Preference</label>
+                <select name="seat_preference" required>
+                    <option value="Window">Window</option>
+                    <option value="Middle">Middle</option>
+                    <option value="Aisle">Aisle</option>
+                </select>
+            </div>
+
+        </div>
+
+        <h3>Passenger Information</h3>
+
+        <div class="form-grid">
+
+            <div class="field">
+                <label>Full Name</label>
+                <input type="text" name="full_name"
+                       placeholder="Enter full name" required>
+            </div>
+
+            <div class="field">
+                <label>Email Address</label>
+                <input type="email" name="email"
+                       placeholder="Enter email" required>
+            </div>
+
+            <div class="field">
+                <label>Phone Number</label>
+                <input type="tel" name="phone"
+                       placeholder="Enter phone number" required>
+            </div>
+
+            <div class="field">
+                <label>Age</label>
+                <input type="number" name="age"
+                       min="1" max="120" required>
+            </div>
+
+            <div class="field">
+                <label>Gender</label>
+                <select name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Nationality</label>
+                <input type="text" name="nationality"
+                       placeholder="Enter nationality" required>
+            </div>
+
+            <div class="field">
+                <label>Payment Method</label>
+                <select name="payment_method" required>
+                    <option value="">Select Payment Method</option>
+                    <option>Cash Payment</option>
+                    <option>Bank Transfer</option>
+                    <option>Credit/Debit Card</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="fare-box">
+            <h3>Estimated Fare</h3>
+            <p>Distance: <span id="distance">0</span> km</p>
+            <p>Total Passengers: <span id="passengerCount">1</span></p>
+            <h2>PKR <span id="totalFare">0</span></h2>
+        </div>
+
+        <input type="hidden" name="distance_km" id="distanceInput">
+        <input type="hidden" name="total_fare" id="fareInput">
+
+        <button type="submit" id="submitBtn">Review Booking</button>
+
+        <div id="message"></div>
+
+    </form>
+</div>
+
+<script src="booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Airlines - Sign Up</title>
+    <link rel="stylesheet" href="signin.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="bmw logo.jpg" alt="BMW Airlines Logo">
+        <h2>BMW AIRLINES</h2>
+    </div>
+
+    <nav>
+        <a href="hamza.html">Home</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="form-box">
+        <h2>Sign Up</h2>
+
+        <form action="signup.php" method="POST">
+            <label>Full Name</label>
+            <input type="text" name="name" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required>
+
+            <label>Age</label>
+            <input type="number" name="age" min="1" required>
+
+            <label>Gender</label>
+            <select name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Password</label>
+            <input type="password" name="password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" name="confirm_password" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p>Already have an account?
+            <a href="signin.html">Sign In</a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
